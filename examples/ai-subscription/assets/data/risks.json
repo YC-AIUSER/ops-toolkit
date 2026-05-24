@@ -1,0 +1,25 @@
+{
+  "last_updated": "2026-05-05",
+  "risks": [
+    {
+      "title": "平台条款变化",
+      "level": "high",
+      "mitigation": "仅为客户自有账号完成订阅充值，不提供账号共享或转让，并在成交前发送 TOS 披露。"
+    },
+    {
+      "title": "支付通道失败",
+      "level": "medium",
+      "mitigation": "保留 Apple Gift Card 与虚拟卡两类通道；失败订单全额退款。"
+    },
+    {
+      "title": "客户网络环境不稳定",
+      "level": "medium",
+      "mitigation": "交付前提醒客户使用稳定网络，交付后以客户可登录和可用截图为证据。"
+    },
+    {
+      "title": "AIGC 标识遗漏",
+      "level": "medium",
+      "mitigation": "所有短视频描述和文章开头由合规模块强制注入 AI 辅助生成标识。"
+    }
+  ]
+}

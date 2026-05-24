@@ -1,0 +1,26 @@
+[project]
+name = "ops-toolkit"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "小型业务运营自动化工具箱 — CRM + 公众号发布 + AI客服 + 合规"
+dependencies = [
+    "reportlab>=4.1,<5.0",
+    "openpyxl>=3.1,<4.0",
+    "Pillow>=10.0",
+    "python-dotenv>=1.0,<2.0",
+    "requests>=2.31,<3.0",
+    "pyyaml>=6.0,<7.0",
+    "wechatpy>=1.8,<2.0",
+    "markdown>=3.6,<4.0",
+    "cryptography>=42.0,<47.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9.0"]
+
+[tool.uv]
+dev-dependencies = ["pytest>=8.0,<9.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["core"]
+pythonpath = ["."]

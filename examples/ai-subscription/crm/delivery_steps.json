@@ -1,0 +1,3 @@
+{
+  "steps": ["payment_confirmed", "gift_card_purchased", "redeemed", "verified"]
+}

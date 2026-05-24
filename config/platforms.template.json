@@ -1,0 +1,12 @@
+{
+  "platforms": {
+    "wechat_mp": {
+      "enabled": true,
+      "auto_publish": false,
+      "aigc_label_required": true,
+      "note": "微信公众号文章发布"
+    }
+  },
+  "aigc_label_required": true,
+  "default_tags": []
+}

@@ -1,0 +1,84 @@
+{
+  "platforms": {
+    "douyin": {
+      "enabled": true,
+      "account": "main",
+      "auto_publish": false,
+      "note": "默认不自动发布，审核后手动确认"
+    },
+    "xiaohongshu": {
+      "enabled": true,
+      "account": "main",
+      "auto_publish": false,
+      "note": "14天验证型获客渠道，默认不自动发布，人工审校后手动确认",
+      "content_matrix": {
+        "tool_recommendation": 0.4,
+        "money_case": 0.3,
+        "subscription_decision": 0.2,
+        "hot_take": 0.1
+      },
+      "tag_templates": {
+        "tool_recommendation": ["AI工具", "AI工具推荐", "AI生产力", "Claude", "ChatGPT", "效率工具"],
+        "money_case": ["AI副业", "AI赚钱", "AI工具", "副业案例", "普通人副业", "AIGC"],
+        "subscription_decision": ["Claude订阅", "ChatGPT充值", "AI订阅价格", "订阅决策", "AI工具省钱"],
+        "risk_check": ["Claude防封", "订阅避坑", "AI订阅", "账号安全", "风险检查"],
+        "hot_take": ["AI资讯", "OpenAI", "Anthropic", "AI工具", "大模型"]
+      },
+      "cover": {
+        "width": 1242,
+        "height": 1660,
+        "aspect_ratio": "3:4",
+        "styles": [
+          {
+            "name": "dark_title",
+            "description": "深色背景+白色大字，适合工具推荐和避坑内容",
+            "background": ["#1a1a2e", "#16213e"],
+            "title_color": ["#ffffff", "#f5f7ff"],
+            "font": ["思源黑体", "苹方"],
+            "title_font_size": "24-32px"
+          },
+          {
+            "name": "product_screenshot",
+            "description": "产品截图+标题叠加，适合订阅教程和价格对比"
+          },
+          {
+            "name": "data_chart",
+            "description": "数据图表风，适合成本分析和工具对比"
+          }
+        ]
+      },
+      "publishing_windows": [
+        {"start": "12:00", "end": "13:00", "priority": 1},
+        {"start": "18:00", "end": "20:00", "priority": 2},
+        {"start": "21:00", "end": "22:00", "priority": 3}
+      ],
+      "weekly_schedule": {
+        "monday": "money_case",
+        "wednesday": "tool_recommendation",
+        "friday": "risk_check",
+        "saturday": "tool_recommendation",
+        "sunday": "money_case"
+      },
+      "validation": {
+        "days": 14,
+        "target_notes": [18, 23],
+        "target_private_messages": 10,
+        "second_tier_exposure": 200,
+        "stop_on_violation_warnings": 2
+      }
+    },
+    "shipinhao": {
+      "enabled": false,
+      "account": null,
+      "auto_publish": false,
+      "note": "暂不支持CLI自动发布，手动操作"
+    },
+    "wechat_mp": {
+      "enabled": true,
+      "auto_publish": false,
+      "note": "公众号文章发布。enabled=true 时推送草稿，auto_publish=true 需认证服务号才可自动发布"
+    }
+  },
+  "default_tags": ["AI工具", "Claude", "ChatGPT", "AI订阅指南"],
+  "aigc_label_required": true
+}

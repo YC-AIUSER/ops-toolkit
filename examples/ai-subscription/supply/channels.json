@@ -1,0 +1,49 @@
+{
+  "last_updated": "2026-05-05",
+  "channels": [
+    {
+      "product": "Claude Max 5x",
+      "region": "美区",
+      "method": "Apple Gift Card",
+      "supplier": "自购（Apple官网/Costco）",
+      "cost_usd": 100,
+      "cost_cny_approx": 730,
+      "lead_time_hours": 1,
+      "reliability": "high",
+      "backup": "第三方GC代购"
+    },
+    {
+      "product": "Claude Max 20x",
+      "region": "美区",
+      "method": "Apple Gift Card",
+      "supplier": "自购",
+      "cost_usd": 200,
+      "cost_cny_approx": 1460,
+      "lead_time_hours": 1,
+      "reliability": "high",
+      "backup": "第三方GC代购"
+    },
+    {
+      "product": "ChatGPT Pro",
+      "region": "美区",
+      "method": "虚拟信用卡",
+      "supplier": "Dupay/OneKey",
+      "cost_usd": 200,
+      "cost_cny_approx": 1470,
+      "lead_time_hours": 0.5,
+      "reliability": "medium",
+      "backup": "Apple GC充值"
+    },
+    {
+      "product": "Cursor Pro",
+      "region": "直付",
+      "method": "虚拟信用卡",
+      "supplier": "Dupay/OneKey",
+      "cost_usd": 20,
+      "cost_cny_approx": 155,
+      "lead_time_hours": 0.5,
+      "reliability": "high",
+      "backup": null
+    }
+  ]
+}

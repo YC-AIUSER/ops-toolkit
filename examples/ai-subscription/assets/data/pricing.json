@@ -1,0 +1,17 @@
+{
+  "last_updated": "2026-05-05",
+  "currency_rates": {"USD_CNY": 7.25},
+  "products": [
+    {"name": "Claude Max 5x", "official_price_usd": 100, "sell_cny": 870, "cost_cny": 730, "margin_cny": 140},
+    {"name": "Claude Max 20x", "official_price_usd": 200, "sell_cny": 1700, "cost_cny": 1460, "margin_cny": 240},
+    {"name": "ChatGPT Pro", "official_price_usd": 200, "sell_cny": 1700, "cost_cny": 1460, "margin_cny": 240},
+    {"name": "Cursor Business", "official_price_usd": 40, "sell_cny": 380, "cost_cny": 300, "margin_cny": 80},
+    {"name": "开发者套装(Claude Max+Cursor+Copilot)", "official_price_usd": 160, "sell_cny": 1400, "cost_cny": 1100, "margin_cny": 300}
+  ],
+  "target": {
+    "monthly_profit": 50000,
+    "avg_margin": 200,
+    "required_orders_per_month": 250,
+    "required_orders_per_day": 9
+  }
+}
